@@ -1,19 +1,31 @@
 ## モデル
 
 ### Weapon
-* id
-* name
-* weapon_type
+* name : string
+* price : int
+* メインウェポン : belong
+* サブウェポン : belong
+* スペシャルウェポン : belong
+
+### MainWeapon
+* weapon_type : int
   * shooter
   * blaster
   * charger
   * roller
-* price
-* メインウェポンの性能
-* サブウェポン
-* スペシャルウェポン
+* 第1項目
+  * range : int
+* 第2項目
+  * attack (シューター) : int 
+  * damage (ブラスター) : int 
+  * charge (チャージャー) : int
+  * speed (ローラー) : int
+* 第3項目
+  * rapid (シューター・ブラスター) : int
+  * mobility (チャージャー) : int
+  * weight (ローラー) : int
 
-### MainWeapon
+----
 * メインウェポンの性能
   * シューター
     * 射程
@@ -26,12 +38,14 @@
   * チャージャー
     * 射程
     * 溜め速度
-    * 機動力
+    * 機動性
   * ローラー
     * 射程
     * 塗り進み速度
-    * 連射力
+    * 軽さ
 
 ### SubWeapon
+* name : string
 
 ### SpecialWeapon
+* name : string
