@@ -1,3 +1,4 @@
 設計メモ的なページ
 
-* [Model](Model)
+* [Weapon](Weapon)
+* [Gear](Gear)
