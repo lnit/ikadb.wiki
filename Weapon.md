@@ -24,6 +24,8 @@
   * rapid (シューター・ブラスター) : int
   * mobility (チャージャー) : int
   * weight (ローラー) : int
+* real_attack : float
+* max_damage : float
 
 ----
 * メインウェポンの性能
