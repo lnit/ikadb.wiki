@@ -2,3 +2,4 @@
 
 * [Weapon](Weapon)
 * [Gear](Gear)
+* [Damage](Damage)
