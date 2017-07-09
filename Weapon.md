@@ -2,10 +2,10 @@
 
 ### Weapon
 * name : string
-* price : int
-* メインウェポン : belong
-* サブウェポン : belong
-* スペシャルウェポン : belong
+* price : int -> 不要
+* メインウェポン : has_one
+* サブウェポン : has_one
+* スペシャルウェポン : has_one
 
 ### MainWeapon
 * weapon_type : int
@@ -24,6 +24,12 @@
   * rapid (シューター・ブラスター) : int
   * mobility (チャージャー) : int
   * weight (ローラー) : int
+* real_damage : float -> 別モデル化
+* max_damage : float -> 別モデル化
+
+### Damage
+
+* belongs_to: :main_weapon
 * real_damage : float
 * max_damage : float
 
